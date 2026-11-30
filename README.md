@@ -63,7 +63,7 @@ Live gauge and chart      Timestamped readings
 ```text
 esp8266-mqtt-iot-monitor/
 ├── esp8266/
-│   └── esp8266_fake_temperature.ino
+│   └── esp8266_temp_testing.ino
 ├── mosquitto/
 │   └── mosquitto.conf.example
 ├── node-red/
