@@ -106,7 +106,7 @@ Keep the broker terminal open.
 
 ### 2. Configure and upload the esp8266 firmware
 
-Open `esp8266/esp8266_fake_temperature.ino` in Arduino IDE.
+Open `esp8266_temp_testing.ino` in Arduino IDE.
 
 Update:
 - `WIFI_SSID` with your Wi-Fi network name.
