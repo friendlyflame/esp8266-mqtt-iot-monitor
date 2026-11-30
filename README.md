@@ -28,6 +28,11 @@ Live gauge and chart      Timestamped readings
 
 ![Node-RED Dashboard](node-red_dashboard.png)
 
+
+## Node-RED Workflow
+
+![Node-RED Workflow](node-red_flow.png)
+
 ## Features
 
 - esp8266 Wi-Fi connectivity.
