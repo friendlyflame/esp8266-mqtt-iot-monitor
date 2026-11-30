@@ -24,6 +24,10 @@ Node-RED Dashboard        CSV file logger
 Live gauge and chart      Timestamped readings
 ```
 
+## Dashboard Visualization
+
+![Node-RED Dashboard](node-red_dashboard.png)
+
 ## Features
 
 - esp8266 Wi-Fi connectivity.
@@ -148,9 +152,6 @@ Configure an MQTT input node:
 
 Connect the MQTT input to your processing function and then to the dashboard gauge and chart. Add a Debug node in parallel if you want to inspect incoming messages.
 
-## Dashboard Visualization
-
-![Node-RED Temperature Dashboard](images/node-red_dashboard.png)
 
 ### 5. Log readings to CSV
 
